@@ -3,7 +3,7 @@
 > ### 📷 Project Preview
 
 <p align="center">
-  <img src="images/cover.png.png" alt="Amazon India Sales Analysis" width="1000"/>
+  <img src="cover.png" alt="Amazon India Sales Analysis" width="1000"/>
 </p>
 
 ---
@@ -229,23 +229,3 @@ The analysis suggests several potential business opportunities:
 
 ---
 
-## 📂 Project Structure
-
-```text
-Amazon-Sales-Analysis-Python/
-│
-├── 📁 images/
-│   ├── sales_analysis.png
-│   ├── category_analysis.png
-│   ├── state_analysis.png
-│   └── ...
-│
-├── 📁 notebooks/
-│   └── Amazon_Sales_Analysis.ipynb
-│
-├── 📁 dataset/
-│   └── amazon_sales.csv
-│
-├── 📄 requirements.txt
-├── 📄 README.md
-└── 📄 .gitignore

@@ -3,7 +3,7 @@
 > ### 📷 Project Preview
 
 <p align="center">
-  <img src="images/cover.png" alt="Amazon India Sales Analysis" width="1000"/>
+  <img src="images/cover.png.png" alt="Amazon India Sales Analysis" width="1000"/>
 </p>
 
 ---
